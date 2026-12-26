@@ -1,0 +1,6 @@
+{
+  "name": "vertical-product-spot",
+  "description": "30-second vertical product spot: image-to-video shots from approved stills. No talking faces.",
+  "max_shots": 10,
+  "orientation": "vertical"
+}

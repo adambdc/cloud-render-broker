@@ -1,0 +1,177 @@
+{
+  "client_ref": "client-ref-0001",
+  "format": "vertical-product-spot",
+  "provider": "fake",
+  "gpu": "RTX PRO 6000",
+  "gpu_rate_usd_per_hour": 3.49,
+  "timeout_seconds": 600,
+  "startup_seconds": 60,
+  "cap_usd": 50.0,
+  "smoke": false,
+  "models": [
+    "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+    "wan_2.1_vae.safetensors",
+    "wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors"
+  ],
+  "nodes": [
+    "LoadImage",
+    "WanImageToVideo",
+    "KSampler",
+    "SaveVideo"
+  ],
+  "loras": [
+    "placeholder_product_style.safetensors"
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "workflow": "workflow_api.json",
+      "inputs": {
+        "image": "stills/s01.png",
+        "prompt": "Slow push in on the product"
+      },
+      "seed": 1037,
+      "output": {
+        "duration_s": 3.0,
+        "fps": 16,
+        "width": 720,
+        "height": 1280
+      }
+    },
+    {
+      "id": "s02",
+      "workflow": "workflow_api.json",
+      "inputs": {
+        "image": "stills/s02.png",
+        "prompt": "Product turns a quarter to the left"
+      },
+      "seed": 1074,
+      "output": {
+        "duration_s": 3.0,
+        "fps": 16,
+        "width": 720,
+        "height": 1280
+      }
+    },
+    {
+      "id": "s03",
+      "workflow": "workflow_api.json",
+      "inputs": {
+        "image": "stills/s03.png",
+        "prompt": "Light sweeps across the label"
+      },
+      "seed": 1111,
+      "output": {
+        "duration_s": 3.0,
+        "fps": 16,
+        "width": 720,
+        "height": 1280
+      }
+    },
+    {
+      "id": "s04",
+      "workflow": "workflow_api.json",
+      "inputs": {
+        "image": "stills/s04.png",
+        "prompt": "Close-up, water beads roll down"
+      },
+      "seed": 1148,
+      "output": {
+        "duration_s": 3.0,
+        "fps": 16,
+        "width": 720,
+        "height": 1280
+      }
+    },
+    {
+      "id": "s05",
+      "workflow": "workflow_api.json",
+      "inputs": {
+        "image": "stills/s05.png",
+        "prompt": "Camera rises from the base"
+      },
+      "seed": 1185,
+      "output": {
+        "duration_s": 3.0,
+        "fps": 16,
+        "width": 720,
+        "height": 1280
+      }
+    },
+    {
+      "id": "s06",
+      "workflow": "workflow_api.json",
+      "inputs": {
+        "image": "stills/s06.png",
+        "prompt": "Product slides into frame"
+      },
+      "seed": 1222,
+      "output": {
+        "duration_s": 3.0,
+        "fps": 16,
+        "width": 720,
+        "height": 1280
+      }
+    },
+    {
+      "id": "s07",
+      "workflow": "workflow_api.json",
+      "inputs": {
+        "image": "stills/s07.png",
+        "prompt": "Shallow focus pull to the logo"
+      },
+      "seed": 1259,
+      "output": {
+        "duration_s": 3.0,
+        "fps": 16,
+        "width": 720,
+        "height": 1280
+      }
+    },
+    {
+      "id": "s08",
+      "workflow": "workflow_api.json",
+      "inputs": {
+        "image": "stills/s08.png",
+        "prompt": "Steam drifts behind the product"
+      },
+      "seed": 1296,
+      "output": {
+        "duration_s": 3.0,
+        "fps": 16,
+        "width": 720,
+        "height": 1280
+      }
+    },
+    {
+      "id": "s09",
+      "workflow": "workflow_api.json",
+      "inputs": {
+        "image": "stills/s09.png",
+        "prompt": "Orbit right around the product"
+      },
+      "seed": 1333,
+      "output": {
+        "duration_s": 3.0,
+        "fps": 16,
+        "width": 720,
+        "height": 1280
+      }
+    },
+    {
+      "id": "s10",
+      "workflow": "workflow_api.json",
+      "inputs": {
+        "image": "stills/s10.png",
+        "prompt": "Product settles, hold for the end card"
+      },
+      "seed": 1370,
+      "output": {
+        "duration_s": 3.0,
+        "fps": 16,
+        "width": 720,
+        "height": 1280
+      }
+    }
+  ]
+}

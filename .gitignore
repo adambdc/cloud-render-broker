@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.forge-prompt.txt
+.pytest_cache/
+.project-map/
+.claude-build.log
+.forge-prompt2.txt
+.env
+.claude-phase2.log

@@ -1,0 +1,52 @@
+{
+  "client_ref": "smoke-wan22-0001",
+  "format": "vertical-product-spot",
+  "provider": "comfy_cloud",
+  "gpu": "RTX PRO 6000",
+  "gpu_rate_usd_per_hour": 3.49,
+  "timeout_seconds": 600,
+  "startup_seconds": 60,
+  "cap_usd": 5.0,
+  "smoke": true,
+  "models": [
+    "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+    "wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
+    "wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
+    "wan_2.1_vae.safetensors"
+  ],
+  "nodes": [
+    "CLIPLoader",
+    "CLIPTextEncode",
+    "CreateVideo",
+    "KSamplerAdvanced",
+    "LoadImage",
+    "LoraLoaderModelOnly",
+    "ModelSamplingSD3",
+    "SaveVideo",
+    "UNETLoader",
+    "VAEDecode",
+    "VAELoader",
+    "WanImageToVideo"
+  ],
+  "loras": [
+    "wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
+    "wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors"
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "workflow": "workflow_api.json",
+      "inputs": {
+        "image": "still.png",
+        "prompt": "The camera slowly pushes in on the bottle standing on the table while soft light moves across the glass. Smooth, steady motion."
+      },
+      "seed": 1037,
+      "output": {
+        "duration_s": 3.0625,
+        "fps": 16,
+        "width": 720,
+        "height": 1280
+      }
+    }
+  ]
+}
